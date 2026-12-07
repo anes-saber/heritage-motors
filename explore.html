@@ -1,0 +1,1550 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Explore the Heritage Motors vintage car collection. Search by marque, model, or year, filter by decade, and browse exterior and interior photo galleries.">
+  <meta name="theme-color" content="#f6f1e9">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <!-- Placeholder: replace the heritagemotors.example URLs with the live domain before publishing. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Heritage Motors">
+  <meta property="og:title" content="Heritage Motors — Explore">
+  <meta property="og:description" content="Explore the Heritage Motors vintage car collection. Search by marque, model, or year, filter by decade, and browse exterior and interior photo galleries.">
+  <meta property="og:url" content="https://heritagemotors.example/explore.html">
+  <meta property="og:image" content="https://heritagemotors.example/photos/mercedes-300sl-gullwing-1.jpg">
+  <meta property="og:image:alt" content="1955 Mercedes-Benz 300 SL Gullwing, exterior view">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Heritage Motors — Explore">
+  <meta name="twitter:description" content="Explore the Heritage Motors vintage car collection. Search by marque, model, or year, filter by decade, and browse exterior and interior photo galleries.">
+  <meta name="twitter:image" content="https://heritagemotors.example/photos/mercedes-300sl-gullwing-1.jpg">
+  <meta name="twitter:image:alt" content="1955 Mercedes-Benz 300 SL Gullwing, exterior view">
+  <title>Heritage Motors — Explore</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="app-shell">
+    <!-- Shared App Header -->
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a href="index.html" class="brand-link">
+          <svg class="brand-mark" width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <circle cx="16" cy="16" r="14" stroke="#1c1915" stroke-width="1.75"></circle>
+            <path d="M5 19.5C9.5 16.5 22.5 16.5 27 19.5" stroke="#9c4a1f" stroke-width="1.75" stroke-linecap="round"></path>
+            <circle cx="16" cy="13" r="2.25" fill="#9c4a1f"></circle>
+          </svg>
+          <span class="type-headline-sm">Heritage Motors</span>
+        </a>
+        <nav aria-label="Primary navigation" class="bnav">
+      <ul class="bnav__list">
+        <li class="bnav__item">
+          <a href="index.html" class="bnav__link">
+            <svg class="bnav__icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M3 10.5 12 3l9 7.5"></path>
+              <path d="M5.5 9.5V20h13V9.5"></path>
+              <path d="M10 20v-5.5h4V20"></path>
+            </svg>
+            <span class="bnav__label type-label-sm">Home</span>
+          </a>
+        </li>
+        <li class="bnav__item">
+          <a href="explore.html" class="bnav__link" aria-current="page">
+            <svg class="bnav__icon" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="9"></circle>
+              <polygon points="15.5 8.5 13.5 13.5 8.5 15.5 10.5 10.5 15.5 8.5"></polygon>
+            </svg>
+            <span class="bnav__label type-label-sm">Explore</span>
+          </a>
+        </li>
+        <li class="bnav__item">
+          <a href="buy.html" class="bnav__link">
+            <svg class="bnav__icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M6 8h12l-1 12H7L6 8z"></path>
+              <path d="M9 8V6a3 3 0 0 1 6 0v2"></path>
+            </svg>
+            <span class="bnav__label type-label-sm">Buy</span>
+          </a>
+        </li>
+        <li class="bnav__item">
+          <a href="discoveries.html" class="bnav__link">
+            <svg class="bnav__icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M2 5.5A2.5 2.5 0 0 1 4.5 3H12v17H4.5A2.5 2.5 0 0 0 2 22V5.5z"></path>
+              <path d="M22 5.5A2.5 2.5 0 0 0 19.5 3H12v17h7.5a2.5 2.5 0 0 1 2.5 2V5.5z"></path>
+            </svg>
+            <span class="bnav__label type-label-sm">Discoveries</span>
+          </a>
+        </li>
+        <li class="bnav__item">
+          <a href="profile.html" class="bnav__link">
+            <svg class="bnav__icon" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="8" r="4"></circle>
+              <path d="M4.5 20a7.5 7.5 0 0 1 15 0"></path>
+            </svg>
+            <span class="bnav__label type-label-sm">Profile</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+        <span class="header-meta type-mono-sm">25 cars</span>
+      </div>
+    </header>
+
+    <main id="main-content" class="site-main" tabindex="-1">
+      <div class="container page-body">
+        <!-- Page Heading & Search -->
+        <section class="explore-controls" aria-labelledby="explore-heading">
+          <div class="page-header page-header--flush">
+            <h1 id="explore-heading" class="type-headline-lg">Explore the collection</h1>
+            <p class="page-header__lead type-body-md">
+              Twenty-five classics from five marques. Search, filter by marque or era, and hover or focus a card to inspect exterior and interior angles.
+            </p>
+          </div>
+
+          <form id="explore-search-form" action="explore.html" method="get" class="search-form" role="search">
+            <div class="search-field">
+              <svg class="icon search-field__icon" viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="11" cy="11" r="7"></circle>
+                <path d="m20 20-3.5-3.5"></path>
+              </svg>
+              <label for="search-cars" class="sr-only">Search vintage cars by marque, model, or year</label>
+              <input id="search-cars" name="q" type="search" placeholder="Search" class="input input--search type-body-md">
+            </div>
+            <label for="filter-marque" class="sr-only">Filter by marque</label>
+            <select id="filter-marque" name="marque" class="input marque-select type-body-md">
+              <option value="all">All marques (25)</option>
+              <option value="porsche">Porsche (5)</option>
+              <option value="ferrari">Ferrari (5)</option>
+              <option value="mercedes-benz">Mercedes-Benz (5)</option>
+              <option value="jaguar">Jaguar (5)</option>
+              <option value="rolls-royce">Rolls-Royce (5)</option>
+            </select>
+            <button type="submit" class="btn btn--primary">Search</button>
+          </form>
+
+          <!-- Decade Filter Chips: real links, enhanced by JavaScript -->
+          <nav class="chip-group" aria-label="Filter by era">
+            <a href="explore.html" data-era-filter="all" class="era-chip type-label-sm is-active" aria-current="true">All eras (25)</a>
+            <a href="explore.html?era=prewar" data-era-filter="prewar" class="era-chip type-label-sm">Pre-war (4)</a>
+            <a href="explore.html?era=1940s" data-era-filter="1940s" class="era-chip type-label-sm">1940s (1)</a>
+            <a href="explore.html?era=1950s" data-era-filter="1950s" class="era-chip type-label-sm">1950s (11)</a>
+            <a href="explore.html?era=1960s" data-era-filter="1960s" class="era-chip type-label-sm">1960s (8)</a>
+            <a href="explore.html?era=1970s" data-era-filter="1970s" class="era-chip type-label-sm">1970s (1)</a>
+          </nav>
+
+          <div class="explore-status" aria-live="polite">
+            <span id="explore-count" class="type-mono-sm tabular-nums">Showing 25 of 25 vehicles</span>
+            <button id="explore-reset" type="button" class="text-link text-link--bare type-label-sm hidden">Reset filters</button>
+          </div>
+        </section>
+
+        <!-- All 25 Cars Grid -->
+        <section aria-label="Vintage car catalogue">
+          <div id="catalogue-grid" class="car-grid">
+            <!-- verify: 1955 Porsche 356 Speedster — original list price and sample asking price placeholder -->
+            <article class="car-card" data-era="1950s" data-marque="porsche" data-search="1955 porsche 356 speedster 1.6l flat-four 4-speed manual roadster 1950s stuttgart" data-car-card>
+              <div class="slideshow">
+                <div class="slide" data-slide-index="0">
+                  <img src="photos/porsche-356-speedster-1.jpg" alt="1955 Porsche 356 Speedster exterior view" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">1/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="1" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/porsche-356-speedster-2.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">2/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="2" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/porsche-356-speedster-3.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">3/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="3" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/porsche-356-speedster-4.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">4/4 · Interior</span>
+                </div>
+                <div class="gallery-controls">
+                  <button class="gallery-btn gallery-btn--prev" type="button" aria-label="Previous photo, 1955 Porsche 356 Speedster" data-gallery-prev>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg>
+                  </button>
+                  <button class="gallery-btn gallery-btn--next" type="button" aria-label="Next photo, 1955 Porsche 356 Speedster" data-gallery-next>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+                  </button>
+                  <button class="gallery-pause" type="button" aria-label="Pause slideshow, 1955 Porsche 356 Speedster" data-gallery-pause>
+                    <svg class="icon gallery-pause__icon gallery-pause__icon--pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12"></path><path d="M15 6v12"></path></svg>
+                    <svg class="icon gallery-pause__icon gallery-pause__icon--play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7-11-7z"></path></svg>
+                    <span class="gallery-pause__text" aria-hidden="true">Pause</span>
+                  </button>
+                  <div class="gallery-dots" role="group" aria-label="Choose photo, 1955 Porsche 356 Speedster">
+                    <button class="gallery-dot" type="button" aria-label="Show photo 1: Exterior, 1955 Porsche 356 Speedster" data-gallery-dot="0" aria-current="true"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 2: Exterior, 1955 Porsche 356 Speedster" data-gallery-dot="1"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 3: Exterior, 1955 Porsche 356 Speedster" data-gallery-dot="2"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 4: Interior, 1955 Porsche 356 Speedster" data-gallery-dot="3"></button>
+                  </div>
+                </div>
+              </div>
+              <div class="car-card__body">
+                <h2 class="type-headline-sm"><a class="car-card__link" href="buy.html#porsche-356-speedster">1955 Porsche 356 Speedster</a></h2>
+                <p class="car-card__sub type-body-md">1.6L flat-four · 4-speed manual</p>
+                <div class="car-card__prices">
+                  <div class="car-card__price-row">
+                    <span class="car-card__orig type-mono-sm">Orig list · 1950s</span>
+                    <span class="car-card__orig type-mono-sm tabular-nums">~$2,995</span>
+                  </div>
+                  <div class="car-card__price-row">
+                    <span class="type-label-sm">Sample asking</span>
+                    <span class="car-card__ask type-label-lg tabular-nums">$395,000</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- verify: 1956 Porsche 356 Carrera — original list price and sample asking price placeholder -->
+            <article class="car-card" data-era="1950s" data-marque="porsche" data-search="1956 porsche 356 carrera 1.5l four-cam flat-four 4-speed manual coupe 1950s stuttgart" data-car-card>
+              <div class="slideshow">
+                <div class="slide" data-slide-index="0">
+                  <img src="photos/porsche-356-carrera-1.jpg" alt="1956 Porsche 356 Carrera exterior view" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">1/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="1" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/porsche-356-carrera-2.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">2/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="2" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/porsche-356-carrera-3.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">3/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="3" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/porsche-356-carrera-4.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">4/4 · Exterior</span>
+                </div>
+                <div class="gallery-controls">
+                  <button class="gallery-btn gallery-btn--prev" type="button" aria-label="Previous photo, 1956 Porsche 356 Carrera" data-gallery-prev>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg>
+                  </button>
+                  <button class="gallery-btn gallery-btn--next" type="button" aria-label="Next photo, 1956 Porsche 356 Carrera" data-gallery-next>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+                  </button>
+                  <button class="gallery-pause" type="button" aria-label="Pause slideshow, 1956 Porsche 356 Carrera" data-gallery-pause>
+                    <svg class="icon gallery-pause__icon gallery-pause__icon--pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12"></path><path d="M15 6v12"></path></svg>
+                    <svg class="icon gallery-pause__icon gallery-pause__icon--play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7-11-7z"></path></svg>
+                    <span class="gallery-pause__text" aria-hidden="true">Pause</span>
+                  </button>
+                  <div class="gallery-dots" role="group" aria-label="Choose photo, 1956 Porsche 356 Carrera">
+                    <button class="gallery-dot" type="button" aria-label="Show photo 1: Exterior, 1956 Porsche 356 Carrera" data-gallery-dot="0" aria-current="true"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 2: Exterior, 1956 Porsche 356 Carrera" data-gallery-dot="1"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 3: Exterior, 1956 Porsche 356 Carrera" data-gallery-dot="2"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 4: Exterior, 1956 Porsche 356 Carrera" data-gallery-dot="3"></button>
+                  </div>
+                </div>
+              </div>
+              <div class="car-card__body">
+                <h2 class="type-headline-sm"><a class="car-card__link" href="buy.html#porsche-356-carrera">1956 Porsche 356 Carrera</a></h2>
+                <p class="car-card__sub type-body-md">1.5L four-cam flat-four · 4-speed manual</p>
+                <div class="car-card__prices">
+                  <div class="car-card__price-row">
+                    <span class="car-card__orig type-mono-sm">Orig list · 1950s</span>
+                    <span class="car-card__orig type-mono-sm tabular-nums">~$5,800</span>
+                  </div>
+                  <div class="car-card__price-row">
+                    <span class="type-label-sm">Sample asking</span>
+                    <span class="car-card__ask type-label-lg tabular-nums">$685,000</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- verify: 1955 Porsche 550 Spyder — original list price and sample asking price placeholder -->
+            <article class="car-card" data-era="1950s" data-marque="porsche" data-search="1955 porsche 550 spyder 1.5l type 547 four-cam flat-four 4-speed manual spyder 1950s stuttgart" data-car-card>
+              <div class="slideshow">
+                <div class="slide" data-slide-index="0">
+                  <img src="photos/porsche-550-spyder-1.jpg" alt="1955 Porsche 550 Spyder exterior view" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">1/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="1" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/porsche-550-spyder-2.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">2/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="2" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/porsche-550-spyder-3.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">3/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="3" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/porsche-550-spyder-4.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">4/4 · Interior</span>
+                </div>
+                <div class="gallery-controls">
+                  <button class="gallery-btn gallery-btn--prev" type="button" aria-label="Previous photo, 1955 Porsche 550 Spyder" data-gallery-prev>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg>
+                  </button>
+                  <button class="gallery-btn gallery-btn--next" type="button" aria-label="Next photo, 1955 Porsche 550 Spyder" data-gallery-next>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+                  </button>
+                  <button class="gallery-pause" type="button" aria-label="Pause slideshow, 1955 Porsche 550 Spyder" data-gallery-pause>
+                    <svg class="icon gallery-pause__icon gallery-pause__icon--pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12"></path><path d="M15 6v12"></path></svg>
+                    <svg class="icon gallery-pause__icon gallery-pause__icon--play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7-11-7z"></path></svg>
+                    <span class="gallery-pause__text" aria-hidden="true">Pause</span>
+                  </button>
+                  <div class="gallery-dots" role="group" aria-label="Choose photo, 1955 Porsche 550 Spyder">
+                    <button class="gallery-dot" type="button" aria-label="Show photo 1: Exterior, 1955 Porsche 550 Spyder" data-gallery-dot="0" aria-current="true"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 2: Exterior, 1955 Porsche 550 Spyder" data-gallery-dot="1"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 3: Exterior, 1955 Porsche 550 Spyder" data-gallery-dot="2"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 4: Interior, 1955 Porsche 550 Spyder" data-gallery-dot="3"></button>
+                  </div>
+                </div>
+              </div>
+              <div class="car-card__body">
+                <h2 class="type-headline-sm"><a class="car-card__link" href="buy.html#porsche-550-spyder">1955 Porsche 550 Spyder</a></h2>
+                <p class="car-card__sub type-body-md">1.5L Type 547 four-cam flat-four · 4-speed manual</p>
+                <div class="car-card__prices">
+                  <div class="car-card__price-row">
+                    <span class="car-card__orig type-mono-sm">Orig list · 1950s</span>
+                    <span class="car-card__orig type-mono-sm tabular-nums">~$6,800</span>
+                  </div>
+                  <div class="car-card__price-row">
+                    <span class="type-label-sm">Sample asking</span>
+                    <span class="car-card__ask type-label-lg tabular-nums">$4,500,000</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- verify: 1964 Porsche 911 — original list price and sample asking price placeholder -->
+            <article class="car-card" data-era="1960s" data-marque="porsche" data-search="1964 porsche 911 2.0l flat-six 5-speed manual coupe 1960s zuffenhausen" data-car-card>
+              <div class="slideshow">
+                <div class="slide" data-slide-index="0">
+                  <img src="photos/porsche-911-1964-1.jpg" alt="1964 Porsche 911 exterior view" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">1/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="1" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/porsche-911-1964-2.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">2/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="2" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/porsche-911-1964-3.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">3/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="3" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/porsche-911-1964-4.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">4/4 · Exterior</span>
+                </div>
+                <div class="gallery-controls">
+                  <button class="gallery-btn gallery-btn--prev" type="button" aria-label="Previous photo, 1964 Porsche 911" data-gallery-prev>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg>
+                  </button>
+                  <button class="gallery-btn gallery-btn--next" type="button" aria-label="Next photo, 1964 Porsche 911" data-gallery-next>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+                  </button>
+                  <button class="gallery-pause" type="button" aria-label="Pause slideshow, 1964 Porsche 911" data-gallery-pause>
+                    <svg class="icon gallery-pause__icon gallery-pause__icon--pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12"></path><path d="M15 6v12"></path></svg>
+                    <svg class="icon gallery-pause__icon gallery-pause__icon--play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7-11-7z"></path></svg>
+                    <span class="gallery-pause__text" aria-hidden="true">Pause</span>
+                  </button>
+                  <div class="gallery-dots" role="group" aria-label="Choose photo, 1964 Porsche 911">
+                    <button class="gallery-dot" type="button" aria-label="Show photo 1: Exterior, 1964 Porsche 911" data-gallery-dot="0" aria-current="true"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 2: Exterior, 1964 Porsche 911" data-gallery-dot="1"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 3: Exterior, 1964 Porsche 911" data-gallery-dot="2"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 4: Exterior, 1964 Porsche 911" data-gallery-dot="3"></button>
+                  </div>
+                </div>
+              </div>
+              <div class="car-card__body">
+                <h2 class="type-headline-sm"><a class="car-card__link" href="buy.html#porsche-911-1964">1964 Porsche 911</a></h2>
+                <p class="car-card__sub type-body-md">2.0L flat-six · 5-speed manual</p>
+                <div class="car-card__prices">
+                  <div class="car-card__price-row">
+                    <span class="car-card__orig type-mono-sm">Orig list · 1960s</span>
+                    <span class="car-card__orig type-mono-sm tabular-nums">~$6,500</span>
+                  </div>
+                  <div class="car-card__price-row">
+                    <span class="type-label-sm">Sample asking</span>
+                    <span class="car-card__ask type-label-lg tabular-nums">$275,000</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- verify: 1973 Porsche 911 Carrera RS 2.7 — original list price and sample asking price placeholder -->
+            <article class="car-card" data-era="1970s" data-marque="porsche" data-search="1973 porsche 911 carrera rs 2.7 2.7l flat-six (mfi) 5-speed type 915 manual coupe 1970s zuffenhausen" data-car-card>
+              <div class="slideshow">
+                <div class="slide" data-slide-index="0">
+                  <img src="photos/porsche-911-carrera-rs-27-1.jpg" alt="1973 Porsche 911 Carrera RS 2.7 exterior view" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">1/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="1" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/porsche-911-carrera-rs-27-2.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">2/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="2" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/porsche-911-carrera-rs-27-3.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">3/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="3" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/porsche-911-carrera-rs-27-4.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">4/4 · Exterior</span>
+                </div>
+                <div class="gallery-controls">
+                  <button class="gallery-btn gallery-btn--prev" type="button" aria-label="Previous photo, 1973 Porsche 911 Carrera RS 2.7" data-gallery-prev>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg>
+                  </button>
+                  <button class="gallery-btn gallery-btn--next" type="button" aria-label="Next photo, 1973 Porsche 911 Carrera RS 2.7" data-gallery-next>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+                  </button>
+                  <button class="gallery-pause" type="button" aria-label="Pause slideshow, 1973 Porsche 911 Carrera RS 2.7" data-gallery-pause>
+                    <svg class="icon gallery-pause__icon gallery-pause__icon--pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12"></path><path d="M15 6v12"></path></svg>
+                    <svg class="icon gallery-pause__icon gallery-pause__icon--play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7-11-7z"></path></svg>
+                    <span class="gallery-pause__text" aria-hidden="true">Pause</span>
+                  </button>
+                  <div class="gallery-dots" role="group" aria-label="Choose photo, 1973 Porsche 911 Carrera RS 2.7">
+                    <button class="gallery-dot" type="button" aria-label="Show photo 1: Exterior, 1973 Porsche 911 Carrera RS 2.7" data-gallery-dot="0" aria-current="true"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 2: Exterior, 1973 Porsche 911 Carrera RS 2.7" data-gallery-dot="1"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 3: Exterior, 1973 Porsche 911 Carrera RS 2.7" data-gallery-dot="2"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 4: Exterior, 1973 Porsche 911 Carrera RS 2.7" data-gallery-dot="3"></button>
+                  </div>
+                </div>
+              </div>
+              <div class="car-card__body">
+                <h2 class="type-headline-sm"><a class="car-card__link" href="buy.html#porsche-911-carrera-rs-27">1973 Porsche 911 Carrera RS 2.7</a></h2>
+                <p class="car-card__sub type-body-md">2.7L flat-six (MFI) · 5-speed Type 915 manual</p>
+                <div class="car-card__prices">
+                  <div class="car-card__price-row">
+                    <span class="car-card__orig type-mono-sm">Orig list · 1970s</span>
+                    <span class="car-card__orig type-mono-sm tabular-nums">~$11,000</span>
+                  </div>
+                  <div class="car-card__price-row">
+                    <span class="type-label-sm">Sample asking</span>
+                    <span class="car-card__ask type-label-lg tabular-nums">$540,000</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- verify: 1949 Ferrari 166 MM Barchetta — period list price and sample asking price placeholder -->
+            <article class="car-card" data-era="1940s" data-marque="ferrari" data-search="1949 ferrari 166 mm barchetta 2.0l colombo v12 5-speed manual barchetta 1940s maranello" data-car-card>
+              <div class="slideshow">
+                <div class="slide" data-slide-index="0">
+                  <img src="photos/ferrari-166-mm-barchetta-1.jpg" alt="1949 Ferrari 166 MM Barchetta exterior view" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">1/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="1" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/ferrari-166-mm-barchetta-2.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">2/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="2" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/ferrari-166-mm-barchetta-3.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">3/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="3" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/ferrari-166-mm-barchetta-4.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">4/4 · Exterior</span>
+                </div>
+                <div class="gallery-controls">
+                  <button class="gallery-btn gallery-btn--prev" type="button" aria-label="Previous photo, 1949 Ferrari 166 MM Barchetta" data-gallery-prev>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg>
+                  </button>
+                  <button class="gallery-btn gallery-btn--next" type="button" aria-label="Next photo, 1949 Ferrari 166 MM Barchetta" data-gallery-next>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+                  </button>
+                  <button class="gallery-pause" type="button" aria-label="Pause slideshow, 1949 Ferrari 166 MM Barchetta" data-gallery-pause>
+                    <svg class="icon gallery-pause__icon gallery-pause__icon--pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12"></path><path d="M15 6v12"></path></svg>
+                    <svg class="icon gallery-pause__icon gallery-pause__icon--play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7-11-7z"></path></svg>
+                    <span class="gallery-pause__text" aria-hidden="true">Pause</span>
+                  </button>
+                  <div class="gallery-dots" role="group" aria-label="Choose photo, 1949 Ferrari 166 MM Barchetta">
+                    <button class="gallery-dot" type="button" aria-label="Show photo 1: Exterior, 1949 Ferrari 166 MM Barchetta" data-gallery-dot="0" aria-current="true"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 2: Exterior, 1949 Ferrari 166 MM Barchetta" data-gallery-dot="1"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 3: Exterior, 1949 Ferrari 166 MM Barchetta" data-gallery-dot="2"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 4: Exterior, 1949 Ferrari 166 MM Barchetta" data-gallery-dot="3"></button>
+                  </div>
+                </div>
+              </div>
+              <div class="car-card__body">
+                <h2 class="type-headline-sm"><a class="car-card__link" href="buy.html#ferrari-166-mm-barchetta">1949 Ferrari 166 MM Barchetta</a></h2>
+                <p class="car-card__sub type-body-md">2.0L Colombo V12 · 5-speed manual</p>
+                <div class="car-card__prices">
+                  <div class="car-card__price-row">
+                    <span class="car-card__orig type-mono-sm">Orig list · 1940s</span>
+                    <span class="car-card__orig type-mono-sm tabular-nums">not recorded</span>
+                  </div>
+                  <div class="car-card__price-row">
+                    <span class="type-label-sm">Sample asking</span>
+                    <span class="car-card__ask type-label-lg tabular-nums">$5,500,000</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- verify: 1963 Ferrari 250 GT Berlinetta Lusso — original list price and sample asking price placeholder -->
+            <article class="car-card" data-era="1960s" data-marque="ferrari" data-search="1963 ferrari 250 gt berlinetta lusso 3.0l colombo v12 4-speed manual berlinetta 1960s maranello" data-car-card>
+              <div class="slideshow">
+                <div class="slide" data-slide-index="0">
+                  <img src="photos/ferrari-250-gt-lusso-1.jpg" alt="1963 Ferrari 250 GT Berlinetta Lusso exterior view" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">1/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="1" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/ferrari-250-gt-lusso-2.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">2/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="2" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/ferrari-250-gt-lusso-3.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">3/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="3" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/ferrari-250-gt-lusso-4.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">4/4 · Exterior</span>
+                </div>
+                <div class="gallery-controls">
+                  <button class="gallery-btn gallery-btn--prev" type="button" aria-label="Previous photo, 1963 Ferrari 250 GT Berlinetta Lusso" data-gallery-prev>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg>
+                  </button>
+                  <button class="gallery-btn gallery-btn--next" type="button" aria-label="Next photo, 1963 Ferrari 250 GT Berlinetta Lusso" data-gallery-next>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+                  </button>
+                  <button class="gallery-pause" type="button" aria-label="Pause slideshow, 1963 Ferrari 250 GT Berlinetta Lusso" data-gallery-pause>
+                    <svg class="icon gallery-pause__icon gallery-pause__icon--pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12"></path><path d="M15 6v12"></path></svg>
+                    <svg class="icon gallery-pause__icon gallery-pause__icon--play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7-11-7z"></path></svg>
+                    <span class="gallery-pause__text" aria-hidden="true">Pause</span>
+                  </button>
+                  <div class="gallery-dots" role="group" aria-label="Choose photo, 1963 Ferrari 250 GT Berlinetta Lusso">
+                    <button class="gallery-dot" type="button" aria-label="Show photo 1: Exterior, 1963 Ferrari 250 GT Berlinetta Lusso" data-gallery-dot="0" aria-current="true"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 2: Exterior, 1963 Ferrari 250 GT Berlinetta Lusso" data-gallery-dot="1"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 3: Exterior, 1963 Ferrari 250 GT Berlinetta Lusso" data-gallery-dot="2"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 4: Exterior, 1963 Ferrari 250 GT Berlinetta Lusso" data-gallery-dot="3"></button>
+                  </div>
+                </div>
+              </div>
+              <div class="car-card__body">
+                <h2 class="type-headline-sm"><a class="car-card__link" href="buy.html#ferrari-250-gt-lusso">1963 Ferrari 250 GT Berlinetta Lusso</a></h2>
+                <p class="car-card__sub type-body-md">3.0L Colombo V12 · 4-speed manual</p>
+                <div class="car-card__prices">
+                  <div class="car-card__price-row">
+                    <span class="car-card__orig type-mono-sm">Orig list · 1960s</span>
+                    <span class="car-card__orig type-mono-sm tabular-nums">~$13,000</span>
+                  </div>
+                  <div class="car-card__price-row">
+                    <span class="type-label-sm">Sample asking</span>
+                    <span class="car-card__ask type-label-lg tabular-nums">$1,800,000</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- verify: 1961 Ferrari 250 GT California Spyder — original list price and sample asking price placeholder -->
+            <article class="car-card" data-era="1960s" data-marque="ferrari" data-search="1961 ferrari 250 gt california spyder 3.0l colombo v12 4-speed manual spyder 1960s maranello" data-car-card>
+              <div class="slideshow">
+                <div class="slide" data-slide-index="0">
+                  <img src="photos/ferrari-250-gt-california-spyder-1.jpg" alt="1961 Ferrari 250 GT California Spyder exterior view" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">1/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="1" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/ferrari-250-gt-california-spyder-2.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">2/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="2" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/ferrari-250-gt-california-spyder-3.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">3/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="3" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/ferrari-250-gt-california-spyder-4.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">4/4 · Exterior</span>
+                </div>
+                <div class="gallery-controls">
+                  <button class="gallery-btn gallery-btn--prev" type="button" aria-label="Previous photo, 1961 Ferrari 250 GT California Spyder" data-gallery-prev>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg>
+                  </button>
+                  <button class="gallery-btn gallery-btn--next" type="button" aria-label="Next photo, 1961 Ferrari 250 GT California Spyder" data-gallery-next>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+                  </button>
+                  <button class="gallery-pause" type="button" aria-label="Pause slideshow, 1961 Ferrari 250 GT California Spyder" data-gallery-pause>
+                    <svg class="icon gallery-pause__icon gallery-pause__icon--pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12"></path><path d="M15 6v12"></path></svg>
+                    <svg class="icon gallery-pause__icon gallery-pause__icon--play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7-11-7z"></path></svg>
+                    <span class="gallery-pause__text" aria-hidden="true">Pause</span>
+                  </button>
+                  <div class="gallery-dots" role="group" aria-label="Choose photo, 1961 Ferrari 250 GT California Spyder">
+                    <button class="gallery-dot" type="button" aria-label="Show photo 1: Exterior, 1961 Ferrari 250 GT California Spyder" data-gallery-dot="0" aria-current="true"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 2: Exterior, 1961 Ferrari 250 GT California Spyder" data-gallery-dot="1"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 3: Exterior, 1961 Ferrari 250 GT California Spyder" data-gallery-dot="2"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 4: Exterior, 1961 Ferrari 250 GT California Spyder" data-gallery-dot="3"></button>
+                  </div>
+                </div>
+              </div>
+              <div class="car-card__body">
+                <h2 class="type-headline-sm"><a class="car-card__link" href="buy.html#ferrari-250-gt-california-spyder">1961 Ferrari 250 GT California Spyder</a></h2>
+                <p class="car-card__sub type-body-md">3.0L Colombo V12 · 4-speed manual</p>
+                <div class="car-card__prices">
+                  <div class="car-card__price-row">
+                    <span class="car-card__orig type-mono-sm">Orig list · 1960s</span>
+                    <span class="car-card__orig type-mono-sm tabular-nums">~$14,000</span>
+                  </div>
+                  <div class="car-card__price-row">
+                    <span class="type-label-sm">Sample asking</span>
+                    <span class="car-card__ask type-label-lg tabular-nums">$15,000,000</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- verify: 1958 Ferrari 250 Testa Rossa — period list price and sample asking price placeholder -->
+            <article class="car-card" data-era="1950s" data-marque="ferrari" data-search="1958 ferrari 250 testa rossa 3.0l colombo v12 4-speed manual sports racing barchetta 1950s maranello" data-car-card>
+              <div class="slideshow">
+                <div class="slide" data-slide-index="0">
+                  <img src="photos/ferrari-250-testa-rossa-1.jpg" alt="1958 Ferrari 250 Testa Rossa exterior view" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">1/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="1" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/ferrari-250-testa-rossa-2.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">2/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="2" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/ferrari-250-testa-rossa-3.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">3/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="3" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/ferrari-250-testa-rossa-4.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">4/4 · Interior</span>
+                </div>
+                <div class="gallery-controls">
+                  <button class="gallery-btn gallery-btn--prev" type="button" aria-label="Previous photo, 1958 Ferrari 250 Testa Rossa" data-gallery-prev>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg>
+                  </button>
+                  <button class="gallery-btn gallery-btn--next" type="button" aria-label="Next photo, 1958 Ferrari 250 Testa Rossa" data-gallery-next>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+                  </button>
+                  <button class="gallery-pause" type="button" aria-label="Pause slideshow, 1958 Ferrari 250 Testa Rossa" data-gallery-pause>
+                    <svg class="icon gallery-pause__icon gallery-pause__icon--pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12"></path><path d="M15 6v12"></path></svg>
+                    <svg class="icon gallery-pause__icon gallery-pause__icon--play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7-11-7z"></path></svg>
+                    <span class="gallery-pause__text" aria-hidden="true">Pause</span>
+                  </button>
+                  <div class="gallery-dots" role="group" aria-label="Choose photo, 1958 Ferrari 250 Testa Rossa">
+                    <button class="gallery-dot" type="button" aria-label="Show photo 1: Exterior, 1958 Ferrari 250 Testa Rossa" data-gallery-dot="0" aria-current="true"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 2: Exterior, 1958 Ferrari 250 Testa Rossa" data-gallery-dot="1"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 3: Exterior, 1958 Ferrari 250 Testa Rossa" data-gallery-dot="2"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 4: Interior, 1958 Ferrari 250 Testa Rossa" data-gallery-dot="3"></button>
+                  </div>
+                </div>
+              </div>
+              <div class="car-card__body">
+                <h2 class="type-headline-sm"><a class="car-card__link" href="buy.html#ferrari-250-testa-rossa">1958 Ferrari 250 Testa Rossa</a></h2>
+                <p class="car-card__sub type-body-md">3.0L Colombo V12 · 4-speed manual</p>
+                <div class="car-card__prices">
+                  <div class="car-card__price-row">
+                    <span class="car-card__orig type-mono-sm">Orig list · 1950s</span>
+                    <span class="car-card__orig type-mono-sm tabular-nums">not recorded</span>
+                  </div>
+                  <div class="car-card__price-row">
+                    <span class="type-label-sm">Sample asking</span>
+                    <span class="car-card__ask type-label-lg tabular-nums">$12,000,000</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- verify: 1962 Ferrari 250 GTO — original list price and sample asking price placeholder -->
+            <article class="car-card" data-era="1960s" data-marque="ferrari" data-search="1962 ferrari 250 gto 3.0l colombo v12 5-speed manual berlinetta 1960s maranello" data-car-card>
+              <div class="slideshow">
+                <div class="slide" data-slide-index="0">
+                  <img src="photos/ferrari-250-gto-1.jpg" alt="1962 Ferrari 250 GTO exterior view" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">1/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="1" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/ferrari-250-gto-2.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">2/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="2" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/ferrari-250-gto-3.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">3/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="3" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/ferrari-250-gto-4.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">4/4 · Interior</span>
+                </div>
+                <div class="gallery-controls">
+                  <button class="gallery-btn gallery-btn--prev" type="button" aria-label="Previous photo, 1962 Ferrari 250 GTO" data-gallery-prev>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg>
+                  </button>
+                  <button class="gallery-btn gallery-btn--next" type="button" aria-label="Next photo, 1962 Ferrari 250 GTO" data-gallery-next>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+                  </button>
+                  <button class="gallery-pause" type="button" aria-label="Pause slideshow, 1962 Ferrari 250 GTO" data-gallery-pause>
+                    <svg class="icon gallery-pause__icon gallery-pause__icon--pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12"></path><path d="M15 6v12"></path></svg>
+                    <svg class="icon gallery-pause__icon gallery-pause__icon--play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7-11-7z"></path></svg>
+                    <span class="gallery-pause__text" aria-hidden="true">Pause</span>
+                  </button>
+                  <div class="gallery-dots" role="group" aria-label="Choose photo, 1962 Ferrari 250 GTO">
+                    <button class="gallery-dot" type="button" aria-label="Show photo 1: Exterior, 1962 Ferrari 250 GTO" data-gallery-dot="0" aria-current="true"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 2: Exterior, 1962 Ferrari 250 GTO" data-gallery-dot="1"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 3: Exterior, 1962 Ferrari 250 GTO" data-gallery-dot="2"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 4: Interior, 1962 Ferrari 250 GTO" data-gallery-dot="3"></button>
+                  </div>
+                </div>
+              </div>
+              <div class="car-card__body">
+                <h2 class="type-headline-sm"><a class="car-card__link" href="buy.html#ferrari-250-gto">1962 Ferrari 250 GTO</a></h2>
+                <p class="car-card__sub type-body-md">3.0L Colombo V12 · 5-speed manual</p>
+                <div class="car-card__prices">
+                  <div class="car-card__price-row">
+                    <span class="car-card__orig type-mono-sm">Orig list · 1960s</span>
+                    <span class="car-card__orig type-mono-sm tabular-nums">~$18,000</span>
+                  </div>
+                  <div class="car-card__price-row">
+                    <span class="type-label-sm">Sample asking</span>
+                    <span class="car-card__ask type-label-lg tabular-nums">$45,000,000</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- verify: 1937 Mercedes-Benz 540K Special Roadster — period list price and sample asking price placeholder -->
+            <article class="car-card" data-era="prewar" data-marque="mercedes-benz" data-search="1937 mercedes-benz 540k special roadster 5.4l supercharged inline-eight 4-speed manual roadster pre-war sindelfingen" data-car-card>
+              <div class="slideshow">
+                <div class="slide" data-slide-index="0">
+                  <img src="photos/mercedes-540k-special-roadster-1.jpg" alt="1937 Mercedes-Benz 540K Special Roadster exterior view" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">1/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="1" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/mercedes-540k-special-roadster-2.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">2/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="2" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/mercedes-540k-special-roadster-3.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">3/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="3" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/mercedes-540k-special-roadster-4.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">4/4 · Exterior</span>
+                </div>
+                <div class="gallery-controls">
+                  <button class="gallery-btn gallery-btn--prev" type="button" aria-label="Previous photo, 1937 Mercedes-Benz 540K Special Roadster" data-gallery-prev>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg>
+                  </button>
+                  <button class="gallery-btn gallery-btn--next" type="button" aria-label="Next photo, 1937 Mercedes-Benz 540K Special Roadster" data-gallery-next>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+                  </button>
+                  <button class="gallery-pause" type="button" aria-label="Pause slideshow, 1937 Mercedes-Benz 540K Special Roadster" data-gallery-pause>
+                    <svg class="icon gallery-pause__icon gallery-pause__icon--pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12"></path><path d="M15 6v12"></path></svg>
+                    <svg class="icon gallery-pause__icon gallery-pause__icon--play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7-11-7z"></path></svg>
+                    <span class="gallery-pause__text" aria-hidden="true">Pause</span>
+                  </button>
+                  <div class="gallery-dots" role="group" aria-label="Choose photo, 1937 Mercedes-Benz 540K Special Roadster">
+                    <button class="gallery-dot" type="button" aria-label="Show photo 1: Exterior, 1937 Mercedes-Benz 540K Special Roadster" data-gallery-dot="0" aria-current="true"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 2: Exterior, 1937 Mercedes-Benz 540K Special Roadster" data-gallery-dot="1"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 3: Exterior, 1937 Mercedes-Benz 540K Special Roadster" data-gallery-dot="2"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 4: Exterior, 1937 Mercedes-Benz 540K Special Roadster" data-gallery-dot="3"></button>
+                  </div>
+                </div>
+              </div>
+              <div class="car-card__body">
+                <h2 class="type-headline-sm"><a class="car-card__link" href="buy.html#mercedes-540k-special-roadster">1937 Mercedes-Benz 540K Special Roadster</a></h2>
+                <p class="car-card__sub type-body-md">5.4L supercharged inline-eight · 4-speed manual</p>
+                <div class="car-card__prices">
+                  <div class="car-card__price-row">
+                    <span class="car-card__orig type-mono-sm">Orig list · Pre-war</span>
+                    <span class="car-card__orig type-mono-sm tabular-nums">not recorded</span>
+                  </div>
+                  <div class="car-card__price-row">
+                    <span class="type-label-sm">Sample asking</span>
+                    <span class="car-card__ask type-label-lg tabular-nums">$8,000,000</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- verify: 1955 Mercedes-Benz 300 SL Gullwing — original list price and sample asking price placeholder -->
+            <article class="car-card" data-era="1950s" data-marque="mercedes-benz" data-search="1955 mercedes-benz 300 sl gullwing 3.0l m198 inline-six 4-speed manual coupe 1950s stuttgart" data-car-card>
+              <div class="slideshow">
+                <div class="slide" data-slide-index="0">
+                  <img src="photos/mercedes-300sl-gullwing-1.jpg" alt="1955 Mercedes-Benz 300 SL Gullwing exterior view" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">1/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="1" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/mercedes-300sl-gullwing-2.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">2/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="2" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/mercedes-300sl-gullwing-3.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">3/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="3" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/mercedes-300sl-gullwing-4.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">4/4 · Interior</span>
+                </div>
+                <div class="gallery-controls">
+                  <button class="gallery-btn gallery-btn--prev" type="button" aria-label="Previous photo, 1955 Mercedes-Benz 300 SL Gullwing" data-gallery-prev>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg>
+                  </button>
+                  <button class="gallery-btn gallery-btn--next" type="button" aria-label="Next photo, 1955 Mercedes-Benz 300 SL Gullwing" data-gallery-next>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+                  </button>
+                  <button class="gallery-pause" type="button" aria-label="Pause slideshow, 1955 Mercedes-Benz 300 SL Gullwing" data-gallery-pause>
+                    <svg class="icon gallery-pause__icon gallery-pause__icon--pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12"></path><path d="M15 6v12"></path></svg>
+                    <svg class="icon gallery-pause__icon gallery-pause__icon--play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7-11-7z"></path></svg>
+                    <span class="gallery-pause__text" aria-hidden="true">Pause</span>
+                  </button>
+                  <div class="gallery-dots" role="group" aria-label="Choose photo, 1955 Mercedes-Benz 300 SL Gullwing">
+                    <button class="gallery-dot" type="button" aria-label="Show photo 1: Exterior, 1955 Mercedes-Benz 300 SL Gullwing" data-gallery-dot="0" aria-current="true"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 2: Exterior, 1955 Mercedes-Benz 300 SL Gullwing" data-gallery-dot="1"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 3: Exterior, 1955 Mercedes-Benz 300 SL Gullwing" data-gallery-dot="2"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 4: Interior, 1955 Mercedes-Benz 300 SL Gullwing" data-gallery-dot="3"></button>
+                  </div>
+                </div>
+              </div>
+              <div class="car-card__body">
+                <h2 class="type-headline-sm"><a class="car-card__link" href="buy.html#mercedes-300sl-gullwing">1955 Mercedes-Benz 300 SL Gullwing</a></h2>
+                <p class="car-card__sub type-body-md">3.0L M198 inline-six · 4-speed manual</p>
+                <div class="car-card__prices">
+                  <div class="car-card__price-row">
+                    <span class="car-card__orig type-mono-sm">Orig list · 1950s</span>
+                    <span class="car-card__orig type-mono-sm tabular-nums">~$6,820</span>
+                  </div>
+                  <div class="car-card__price-row">
+                    <span class="type-label-sm">Sample asking</span>
+                    <span class="car-card__ask type-label-lg tabular-nums">$1,420,000</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- verify: 1957 Mercedes-Benz 190 SL — original list price and sample asking price placeholder -->
+            <article class="car-card" data-era="1950s" data-marque="mercedes-benz" data-search="1957 mercedes-benz 190 sl 1.9l inline-four 4-speed manual roadster 1950s stuttgart" data-car-card>
+              <div class="slideshow">
+                <div class="slide" data-slide-index="0">
+                  <img src="photos/mercedes-190sl-1.jpg" alt="1957 Mercedes-Benz 190 SL exterior view" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">1/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="1" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/mercedes-190sl-2.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">2/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="2" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/mercedes-190sl-3.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">3/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="3" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/mercedes-190sl-4.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">4/4 · Interior</span>
+                </div>
+                <div class="gallery-controls">
+                  <button class="gallery-btn gallery-btn--prev" type="button" aria-label="Previous photo, 1957 Mercedes-Benz 190 SL" data-gallery-prev>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg>
+                  </button>
+                  <button class="gallery-btn gallery-btn--next" type="button" aria-label="Next photo, 1957 Mercedes-Benz 190 SL" data-gallery-next>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+                  </button>
+                  <button class="gallery-pause" type="button" aria-label="Pause slideshow, 1957 Mercedes-Benz 190 SL" data-gallery-pause>
+                    <svg class="icon gallery-pause__icon gallery-pause__icon--pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12"></path><path d="M15 6v12"></path></svg>
+                    <svg class="icon gallery-pause__icon gallery-pause__icon--play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7-11-7z"></path></svg>
+                    <span class="gallery-pause__text" aria-hidden="true">Pause</span>
+                  </button>
+                  <div class="gallery-dots" role="group" aria-label="Choose photo, 1957 Mercedes-Benz 190 SL">
+                    <button class="gallery-dot" type="button" aria-label="Show photo 1: Exterior, 1957 Mercedes-Benz 190 SL" data-gallery-dot="0" aria-current="true"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 2: Exterior, 1957 Mercedes-Benz 190 SL" data-gallery-dot="1"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 3: Exterior, 1957 Mercedes-Benz 190 SL" data-gallery-dot="2"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 4: Interior, 1957 Mercedes-Benz 190 SL" data-gallery-dot="3"></button>
+                  </div>
+                </div>
+              </div>
+              <div class="car-card__body">
+                <h2 class="type-headline-sm"><a class="car-card__link" href="buy.html#mercedes-190sl">1957 Mercedes-Benz 190 SL</a></h2>
+                <p class="car-card__sub type-body-md">1.9L inline-four · 4-speed manual</p>
+                <div class="car-card__prices">
+                  <div class="car-card__price-row">
+                    <span class="car-card__orig type-mono-sm">Orig list · 1950s</span>
+                    <span class="car-card__orig type-mono-sm tabular-nums">~$3,998</span>
+                  </div>
+                  <div class="car-card__price-row">
+                    <span class="type-label-sm">Sample asking</span>
+                    <span class="car-card__ask type-label-lg tabular-nums">$185,000</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- verify: 1958 Mercedes-Benz 300 SL Roadster — original list price and sample asking price placeholder -->
+            <article class="car-card" data-era="1950s" data-marque="mercedes-benz" data-search="1958 mercedes-benz 300 sl roadster 3.0l m198 inline-six 4-speed manual roadster 1950s stuttgart" data-car-card>
+              <div class="slideshow">
+                <div class="slide" data-slide-index="0">
+                  <img src="photos/mercedes-300sl-roadster-1.jpg" alt="1958 Mercedes-Benz 300 SL Roadster exterior view" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">1/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="1" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/mercedes-300sl-roadster-2.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">2/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="2" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/mercedes-300sl-roadster-3.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">3/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="3" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/mercedes-300sl-roadster-4.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">4/4 · Exterior</span>
+                </div>
+                <div class="gallery-controls">
+                  <button class="gallery-btn gallery-btn--prev" type="button" aria-label="Previous photo, 1958 Mercedes-Benz 300 SL Roadster" data-gallery-prev>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg>
+                  </button>
+                  <button class="gallery-btn gallery-btn--next" type="button" aria-label="Next photo, 1958 Mercedes-Benz 300 SL Roadster" data-gallery-next>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+                  </button>
+                  <button class="gallery-pause" type="button" aria-label="Pause slideshow, 1958 Mercedes-Benz 300 SL Roadster" data-gallery-pause>
+                    <svg class="icon gallery-pause__icon gallery-pause__icon--pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12"></path><path d="M15 6v12"></path></svg>
+                    <svg class="icon gallery-pause__icon gallery-pause__icon--play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7-11-7z"></path></svg>
+                    <span class="gallery-pause__text" aria-hidden="true">Pause</span>
+                  </button>
+                  <div class="gallery-dots" role="group" aria-label="Choose photo, 1958 Mercedes-Benz 300 SL Roadster">
+                    <button class="gallery-dot" type="button" aria-label="Show photo 1: Exterior, 1958 Mercedes-Benz 300 SL Roadster" data-gallery-dot="0" aria-current="true"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 2: Exterior, 1958 Mercedes-Benz 300 SL Roadster" data-gallery-dot="1"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 3: Exterior, 1958 Mercedes-Benz 300 SL Roadster" data-gallery-dot="2"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 4: Exterior, 1958 Mercedes-Benz 300 SL Roadster" data-gallery-dot="3"></button>
+                  </div>
+                </div>
+              </div>
+              <div class="car-card__body">
+                <h2 class="type-headline-sm"><a class="car-card__link" href="buy.html#mercedes-300sl-roadster">1958 Mercedes-Benz 300 SL Roadster</a></h2>
+                <p class="car-card__sub type-body-md">3.0L M198 inline-six · 4-speed manual</p>
+                <div class="car-card__prices">
+                  <div class="car-card__price-row">
+                    <span class="car-card__orig type-mono-sm">Orig list · 1950s</span>
+                    <span class="car-card__orig type-mono-sm tabular-nums">~$11,000</span>
+                  </div>
+                  <div class="car-card__price-row">
+                    <span class="type-label-sm">Sample asking</span>
+                    <span class="car-card__ask type-label-lg tabular-nums">$1,250,000</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- verify: 1969 Mercedes-Benz 280 SL Pagoda — original list price and sample asking price placeholder -->
+            <article class="car-card" data-era="1960s" data-marque="mercedes-benz" data-search="1969 mercedes-benz 280 sl pagoda 2.8l inline-six 4-speed automatic roadster 1960s stuttgart" data-car-card>
+              <div class="slideshow">
+                <div class="slide" data-slide-index="0">
+                  <img src="photos/mercedes-280sl-pagoda-1.jpg" alt="1969 Mercedes-Benz 280 SL Pagoda exterior view" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">1/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="1" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/mercedes-280sl-pagoda-2.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">2/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="2" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/mercedes-280sl-pagoda-3.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">3/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="3" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/mercedes-280sl-pagoda-4.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">4/4 · Exterior</span>
+                </div>
+                <div class="gallery-controls">
+                  <button class="gallery-btn gallery-btn--prev" type="button" aria-label="Previous photo, 1969 Mercedes-Benz 280 SL Pagoda" data-gallery-prev>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg>
+                  </button>
+                  <button class="gallery-btn gallery-btn--next" type="button" aria-label="Next photo, 1969 Mercedes-Benz 280 SL Pagoda" data-gallery-next>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+                  </button>
+                  <button class="gallery-pause" type="button" aria-label="Pause slideshow, 1969 Mercedes-Benz 280 SL Pagoda" data-gallery-pause>
+                    <svg class="icon gallery-pause__icon gallery-pause__icon--pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12"></path><path d="M15 6v12"></path></svg>
+                    <svg class="icon gallery-pause__icon gallery-pause__icon--play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7-11-7z"></path></svg>
+                    <span class="gallery-pause__text" aria-hidden="true">Pause</span>
+                  </button>
+                  <div class="gallery-dots" role="group" aria-label="Choose photo, 1969 Mercedes-Benz 280 SL Pagoda">
+                    <button class="gallery-dot" type="button" aria-label="Show photo 1: Exterior, 1969 Mercedes-Benz 280 SL Pagoda" data-gallery-dot="0" aria-current="true"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 2: Exterior, 1969 Mercedes-Benz 280 SL Pagoda" data-gallery-dot="1"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 3: Exterior, 1969 Mercedes-Benz 280 SL Pagoda" data-gallery-dot="2"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 4: Exterior, 1969 Mercedes-Benz 280 SL Pagoda" data-gallery-dot="3"></button>
+                  </div>
+                </div>
+              </div>
+              <div class="car-card__body">
+                <h2 class="type-headline-sm"><a class="car-card__link" href="buy.html#mercedes-280sl-pagoda">1969 Mercedes-Benz 280 SL Pagoda</a></h2>
+                <p class="car-card__sub type-body-md">2.8L inline-six · 4-speed automatic</p>
+                <div class="car-card__prices">
+                  <div class="car-card__price-row">
+                    <span class="car-card__orig type-mono-sm">Orig list · 1960s</span>
+                    <span class="car-card__orig type-mono-sm tabular-nums">~$6,900</span>
+                  </div>
+                  <div class="car-card__price-row">
+                    <span class="type-label-sm">Sample asking</span>
+                    <span class="car-card__ask type-label-lg tabular-nums">$145,000</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- verify: 1951 Jaguar XK120 — original list price and sample asking price placeholder -->
+            <article class="car-card" data-era="1950s" data-marque="jaguar" data-search="1951 jaguar xk120 3.4l xk inline-six 4-speed manual roadster 1950s coventry" data-car-card>
+              <div class="slideshow">
+                <div class="slide" data-slide-index="0">
+                  <img src="photos/jaguar-xk120-1.jpg" alt="1951 Jaguar XK120 exterior view" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">1/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="1" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/jaguar-xk120-2.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">2/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="2" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/jaguar-xk120-3.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">3/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="3" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/jaguar-xk120-4.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">4/4 · Interior</span>
+                </div>
+                <div class="gallery-controls">
+                  <button class="gallery-btn gallery-btn--prev" type="button" aria-label="Previous photo, 1951 Jaguar XK120" data-gallery-prev>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg>
+                  </button>
+                  <button class="gallery-btn gallery-btn--next" type="button" aria-label="Next photo, 1951 Jaguar XK120" data-gallery-next>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+                  </button>
+                  <button class="gallery-pause" type="button" aria-label="Pause slideshow, 1951 Jaguar XK120" data-gallery-pause>
+                    <svg class="icon gallery-pause__icon gallery-pause__icon--pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12"></path><path d="M15 6v12"></path></svg>
+                    <svg class="icon gallery-pause__icon gallery-pause__icon--play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7-11-7z"></path></svg>
+                    <span class="gallery-pause__text" aria-hidden="true">Pause</span>
+                  </button>
+                  <div class="gallery-dots" role="group" aria-label="Choose photo, 1951 Jaguar XK120">
+                    <button class="gallery-dot" type="button" aria-label="Show photo 1: Exterior, 1951 Jaguar XK120" data-gallery-dot="0" aria-current="true"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 2: Exterior, 1951 Jaguar XK120" data-gallery-dot="1"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 3: Exterior, 1951 Jaguar XK120" data-gallery-dot="2"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 4: Interior, 1951 Jaguar XK120" data-gallery-dot="3"></button>
+                  </div>
+                </div>
+              </div>
+              <div class="car-card__body">
+                <h2 class="type-headline-sm"><a class="car-card__link" href="buy.html#jaguar-xk120">1951 Jaguar XK120</a></h2>
+                <p class="car-card__sub type-body-md">3.4L XK inline-six · 4-speed manual</p>
+                <div class="car-card__prices">
+                  <div class="car-card__price-row">
+                    <span class="car-card__orig type-mono-sm">Orig list · 1950s</span>
+                    <span class="car-card__orig type-mono-sm tabular-nums">~$3,900</span>
+                  </div>
+                  <div class="car-card__price-row">
+                    <span class="type-label-sm">Sample asking</span>
+                    <span class="car-card__ask type-label-lg tabular-nums">$135,000</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- verify: 1952 Jaguar C-Type — period list price and sample asking price placeholder -->
+            <article class="car-card" data-era="1950s" data-marque="jaguar" data-search="1952 jaguar c-type 3.4l xk inline-six 4-speed manual sports racing 1950s coventry" data-car-card>
+              <div class="slideshow">
+                <div class="slide" data-slide-index="0">
+                  <img src="photos/jaguar-c-type-1.jpg" alt="1952 Jaguar C-Type exterior view" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">1/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="1" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/jaguar-c-type-2.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">2/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="2" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/jaguar-c-type-3.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">3/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="3" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/jaguar-c-type-4.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">4/4 · Exterior</span>
+                </div>
+                <div class="gallery-controls">
+                  <button class="gallery-btn gallery-btn--prev" type="button" aria-label="Previous photo, 1952 Jaguar C-Type" data-gallery-prev>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg>
+                  </button>
+                  <button class="gallery-btn gallery-btn--next" type="button" aria-label="Next photo, 1952 Jaguar C-Type" data-gallery-next>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+                  </button>
+                  <button class="gallery-pause" type="button" aria-label="Pause slideshow, 1952 Jaguar C-Type" data-gallery-pause>
+                    <svg class="icon gallery-pause__icon gallery-pause__icon--pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12"></path><path d="M15 6v12"></path></svg>
+                    <svg class="icon gallery-pause__icon gallery-pause__icon--play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7-11-7z"></path></svg>
+                    <span class="gallery-pause__text" aria-hidden="true">Pause</span>
+                  </button>
+                  <div class="gallery-dots" role="group" aria-label="Choose photo, 1952 Jaguar C-Type">
+                    <button class="gallery-dot" type="button" aria-label="Show photo 1: Exterior, 1952 Jaguar C-Type" data-gallery-dot="0" aria-current="true"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 2: Exterior, 1952 Jaguar C-Type" data-gallery-dot="1"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 3: Exterior, 1952 Jaguar C-Type" data-gallery-dot="2"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 4: Exterior, 1952 Jaguar C-Type" data-gallery-dot="3"></button>
+                  </div>
+                </div>
+              </div>
+              <div class="car-card__body">
+                <h2 class="type-headline-sm"><a class="car-card__link" href="buy.html#jaguar-c-type">1952 Jaguar C-Type</a></h2>
+                <p class="car-card__sub type-body-md">3.4L XK inline-six · 4-speed manual</p>
+                <div class="car-card__prices">
+                  <div class="car-card__price-row">
+                    <span class="car-card__orig type-mono-sm">Orig list · 1950s</span>
+                    <span class="car-card__orig type-mono-sm tabular-nums">not recorded</span>
+                  </div>
+                  <div class="car-card__price-row">
+                    <span class="type-label-sm">Sample asking</span>
+                    <span class="car-card__ask type-label-lg tabular-nums">$5,000,000</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- verify: 1955 Jaguar D-Type — period list price and sample asking price placeholder -->
+            <article class="car-card" data-era="1950s" data-marque="jaguar" data-search="1955 jaguar d-type 3.4l xk inline-six 4-speed manual sports racing 1950s coventry" data-car-card>
+              <div class="slideshow">
+                <div class="slide" data-slide-index="0">
+                  <img src="photos/jaguar-d-type-1.jpg" alt="1955 Jaguar D-Type exterior view" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">1/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="1" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/jaguar-d-type-2.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">2/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="2" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/jaguar-d-type-3.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">3/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="3" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/jaguar-d-type-4.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">4/4 · Interior</span>
+                </div>
+                <div class="gallery-controls">
+                  <button class="gallery-btn gallery-btn--prev" type="button" aria-label="Previous photo, 1955 Jaguar D-Type" data-gallery-prev>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg>
+                  </button>
+                  <button class="gallery-btn gallery-btn--next" type="button" aria-label="Next photo, 1955 Jaguar D-Type" data-gallery-next>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+                  </button>
+                  <button class="gallery-pause" type="button" aria-label="Pause slideshow, 1955 Jaguar D-Type" data-gallery-pause>
+                    <svg class="icon gallery-pause__icon gallery-pause__icon--pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12"></path><path d="M15 6v12"></path></svg>
+                    <svg class="icon gallery-pause__icon gallery-pause__icon--play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7-11-7z"></path></svg>
+                    <span class="gallery-pause__text" aria-hidden="true">Pause</span>
+                  </button>
+                  <div class="gallery-dots" role="group" aria-label="Choose photo, 1955 Jaguar D-Type">
+                    <button class="gallery-dot" type="button" aria-label="Show photo 1: Exterior, 1955 Jaguar D-Type" data-gallery-dot="0" aria-current="true"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 2: Exterior, 1955 Jaguar D-Type" data-gallery-dot="1"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 3: Exterior, 1955 Jaguar D-Type" data-gallery-dot="2"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 4: Interior, 1955 Jaguar D-Type" data-gallery-dot="3"></button>
+                  </div>
+                </div>
+              </div>
+              <div class="car-card__body">
+                <h2 class="type-headline-sm"><a class="car-card__link" href="buy.html#jaguar-d-type">1955 Jaguar D-Type</a></h2>
+                <p class="car-card__sub type-body-md">3.4L XK inline-six · 4-speed manual</p>
+                <div class="car-card__prices">
+                  <div class="car-card__price-row">
+                    <span class="car-card__orig type-mono-sm">Orig list · 1950s</span>
+                    <span class="car-card__orig type-mono-sm tabular-nums">not recorded</span>
+                  </div>
+                  <div class="car-card__price-row">
+                    <span class="type-label-sm">Sample asking</span>
+                    <span class="car-card__ask type-label-lg tabular-nums">$6,000,000</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- verify: 1961 Jaguar E-Type Series 1 — original list price and sample asking price placeholder -->
+            <article class="car-card" data-era="1960s" data-marque="jaguar" data-search="1961 jaguar e-type series 1 3.8l xk inline-six 4-speed moss manual coupe 1960s coventry" data-car-card>
+              <div class="slideshow">
+                <div class="slide" data-slide-index="0">
+                  <img src="photos/jaguar-e-type-series-1-1.jpg" alt="1961 Jaguar E-Type Series 1 exterior view" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">1/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="1" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/jaguar-e-type-series-1-2.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">2/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="2" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/jaguar-e-type-series-1-3.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">3/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="3" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/jaguar-e-type-series-1-4.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">4/4 · Interior</span>
+                </div>
+                <div class="gallery-controls">
+                  <button class="gallery-btn gallery-btn--prev" type="button" aria-label="Previous photo, 1961 Jaguar E-Type Series 1" data-gallery-prev>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg>
+                  </button>
+                  <button class="gallery-btn gallery-btn--next" type="button" aria-label="Next photo, 1961 Jaguar E-Type Series 1" data-gallery-next>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+                  </button>
+                  <button class="gallery-pause" type="button" aria-label="Pause slideshow, 1961 Jaguar E-Type Series 1" data-gallery-pause>
+                    <svg class="icon gallery-pause__icon gallery-pause__icon--pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12"></path><path d="M15 6v12"></path></svg>
+                    <svg class="icon gallery-pause__icon gallery-pause__icon--play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7-11-7z"></path></svg>
+                    <span class="gallery-pause__text" aria-hidden="true">Pause</span>
+                  </button>
+                  <div class="gallery-dots" role="group" aria-label="Choose photo, 1961 Jaguar E-Type Series 1">
+                    <button class="gallery-dot" type="button" aria-label="Show photo 1: Exterior, 1961 Jaguar E-Type Series 1" data-gallery-dot="0" aria-current="true"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 2: Exterior, 1961 Jaguar E-Type Series 1" data-gallery-dot="1"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 3: Exterior, 1961 Jaguar E-Type Series 1" data-gallery-dot="2"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 4: Interior, 1961 Jaguar E-Type Series 1" data-gallery-dot="3"></button>
+                  </div>
+                </div>
+              </div>
+              <div class="car-card__body">
+                <h2 class="type-headline-sm"><a class="car-card__link" href="buy.html#jaguar-e-type-series-1">1961 Jaguar E-Type Series 1</a></h2>
+                <p class="car-card__sub type-body-md">3.8L XK inline-six · 4-speed Moss manual</p>
+                <div class="car-card__prices">
+                  <div class="car-card__price-row">
+                    <span class="car-card__orig type-mono-sm">Orig list · 1960s</span>
+                    <span class="car-card__orig type-mono-sm tabular-nums">~$5,595</span>
+                  </div>
+                  <div class="car-card__price-row">
+                    <span class="type-label-sm">Sample asking</span>
+                    <span class="car-card__ask type-label-lg tabular-nums">$165,000</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- verify: 1969 Jaguar XJ6 Series 1 — original list price and sample asking price placeholder -->
+            <article class="car-card" data-era="1960s" data-marque="jaguar" data-search="1969 jaguar xj6 series 1 4.2l xk inline-six 3-speed automatic saloon 1960s coventry" data-car-card>
+              <div class="slideshow">
+                <div class="slide" data-slide-index="0">
+                  <img src="photos/jaguar-xj6-series-1-1.jpg" alt="1969 Jaguar XJ6 Series 1 exterior view" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">1/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="1" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/jaguar-xj6-series-1-2.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">2/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="2" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/jaguar-xj6-series-1-3.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">3/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="3" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/jaguar-xj6-series-1-4.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">4/4 · Exterior</span>
+                </div>
+                <div class="gallery-controls">
+                  <button class="gallery-btn gallery-btn--prev" type="button" aria-label="Previous photo, 1969 Jaguar XJ6 Series 1" data-gallery-prev>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg>
+                  </button>
+                  <button class="gallery-btn gallery-btn--next" type="button" aria-label="Next photo, 1969 Jaguar XJ6 Series 1" data-gallery-next>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+                  </button>
+                  <button class="gallery-pause" type="button" aria-label="Pause slideshow, 1969 Jaguar XJ6 Series 1" data-gallery-pause>
+                    <svg class="icon gallery-pause__icon gallery-pause__icon--pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12"></path><path d="M15 6v12"></path></svg>
+                    <svg class="icon gallery-pause__icon gallery-pause__icon--play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7-11-7z"></path></svg>
+                    <span class="gallery-pause__text" aria-hidden="true">Pause</span>
+                  </button>
+                  <div class="gallery-dots" role="group" aria-label="Choose photo, 1969 Jaguar XJ6 Series 1">
+                    <button class="gallery-dot" type="button" aria-label="Show photo 1: Exterior, 1969 Jaguar XJ6 Series 1" data-gallery-dot="0" aria-current="true"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 2: Exterior, 1969 Jaguar XJ6 Series 1" data-gallery-dot="1"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 3: Exterior, 1969 Jaguar XJ6 Series 1" data-gallery-dot="2"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 4: Exterior, 1969 Jaguar XJ6 Series 1" data-gallery-dot="3"></button>
+                  </div>
+                </div>
+              </div>
+              <div class="car-card__body">
+                <h2 class="type-headline-sm"><a class="car-card__link" href="buy.html#jaguar-xj6-series-1">1969 Jaguar XJ6 Series 1</a></h2>
+                <p class="car-card__sub type-body-md">4.2L XK inline-six · 3-speed automatic</p>
+                <div class="car-card__prices">
+                  <div class="car-card__price-row">
+                    <span class="car-card__orig type-mono-sm">Orig list · 1960s</span>
+                    <span class="car-card__orig type-mono-sm tabular-nums">~$6,800</span>
+                  </div>
+                  <div class="car-card__price-row">
+                    <span class="type-label-sm">Sample asking</span>
+                    <span class="car-card__ask type-label-lg tabular-nums">$32,000</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- verify: 1912 Rolls-Royce Silver Ghost — period list price and sample asking price placeholder -->
+            <article class="car-card" data-era="prewar" data-marque="rolls-royce" data-search="1912 rolls-royce silver ghost 7.4l inline-six 4-speed manual saloon pre-war manchester" data-car-card>
+              <div class="slideshow">
+                <div class="slide" data-slide-index="0">
+                  <img src="photos/rolls-royce-silver-ghost-1.jpg" alt="1912 Rolls-Royce Silver Ghost exterior view" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">1/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="1" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/rolls-royce-silver-ghost-2.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">2/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="2" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/rolls-royce-silver-ghost-3.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">3/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="3" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/rolls-royce-silver-ghost-4.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">4/4 · Interior</span>
+                </div>
+                <div class="gallery-controls">
+                  <button class="gallery-btn gallery-btn--prev" type="button" aria-label="Previous photo, 1912 Rolls-Royce Silver Ghost" data-gallery-prev>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg>
+                  </button>
+                  <button class="gallery-btn gallery-btn--next" type="button" aria-label="Next photo, 1912 Rolls-Royce Silver Ghost" data-gallery-next>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+                  </button>
+                  <button class="gallery-pause" type="button" aria-label="Pause slideshow, 1912 Rolls-Royce Silver Ghost" data-gallery-pause>
+                    <svg class="icon gallery-pause__icon gallery-pause__icon--pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12"></path><path d="M15 6v12"></path></svg>
+                    <svg class="icon gallery-pause__icon gallery-pause__icon--play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7-11-7z"></path></svg>
+                    <span class="gallery-pause__text" aria-hidden="true">Pause</span>
+                  </button>
+                  <div class="gallery-dots" role="group" aria-label="Choose photo, 1912 Rolls-Royce Silver Ghost">
+                    <button class="gallery-dot" type="button" aria-label="Show photo 1: Exterior, 1912 Rolls-Royce Silver Ghost" data-gallery-dot="0" aria-current="true"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 2: Exterior, 1912 Rolls-Royce Silver Ghost" data-gallery-dot="1"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 3: Exterior, 1912 Rolls-Royce Silver Ghost" data-gallery-dot="2"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 4: Interior, 1912 Rolls-Royce Silver Ghost" data-gallery-dot="3"></button>
+                  </div>
+                </div>
+              </div>
+              <div class="car-card__body">
+                <h2 class="type-headline-sm"><a class="car-card__link" href="buy.html#rolls-royce-silver-ghost">1912 Rolls-Royce Silver Ghost</a></h2>
+                <p class="car-card__sub type-body-md">7.4L inline-six · 4-speed manual</p>
+                <div class="car-card__prices">
+                  <div class="car-card__price-row">
+                    <span class="car-card__orig type-mono-sm">Orig list · Pre-war</span>
+                    <span class="car-card__orig type-mono-sm tabular-nums">not recorded</span>
+                  </div>
+                  <div class="car-card__price-row">
+                    <span class="type-label-sm">Sample asking</span>
+                    <span class="car-card__ask type-label-lg tabular-nums">$950,000</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- verify: 1928 Rolls-Royce Phantom I — period list price and sample asking price placeholder -->
+            <article class="car-card" data-era="prewar" data-marque="rolls-royce" data-search="1928 rolls-royce phantom i 7.7l inline-six 4-speed manual saloon pre-war springfield / derby" data-car-card>
+              <div class="slideshow">
+                <div class="slide" data-slide-index="0">
+                  <img src="photos/rolls-royce-phantom-i-1.jpg" alt="1928 Rolls-Royce Phantom I exterior view" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">1/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="1" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/rolls-royce-phantom-i-2.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">2/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="2" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/rolls-royce-phantom-i-3.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">3/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="3" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/rolls-royce-phantom-i-4.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">4/4 · Exterior</span>
+                </div>
+                <div class="gallery-controls">
+                  <button class="gallery-btn gallery-btn--prev" type="button" aria-label="Previous photo, 1928 Rolls-Royce Phantom I" data-gallery-prev>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg>
+                  </button>
+                  <button class="gallery-btn gallery-btn--next" type="button" aria-label="Next photo, 1928 Rolls-Royce Phantom I" data-gallery-next>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+                  </button>
+                  <button class="gallery-pause" type="button" aria-label="Pause slideshow, 1928 Rolls-Royce Phantom I" data-gallery-pause>
+                    <svg class="icon gallery-pause__icon gallery-pause__icon--pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12"></path><path d="M15 6v12"></path></svg>
+                    <svg class="icon gallery-pause__icon gallery-pause__icon--play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7-11-7z"></path></svg>
+                    <span class="gallery-pause__text" aria-hidden="true">Pause</span>
+                  </button>
+                  <div class="gallery-dots" role="group" aria-label="Choose photo, 1928 Rolls-Royce Phantom I">
+                    <button class="gallery-dot" type="button" aria-label="Show photo 1: Exterior, 1928 Rolls-Royce Phantom I" data-gallery-dot="0" aria-current="true"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 2: Exterior, 1928 Rolls-Royce Phantom I" data-gallery-dot="1"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 3: Exterior, 1928 Rolls-Royce Phantom I" data-gallery-dot="2"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 4: Exterior, 1928 Rolls-Royce Phantom I" data-gallery-dot="3"></button>
+                  </div>
+                </div>
+              </div>
+              <div class="car-card__body">
+                <h2 class="type-headline-sm"><a class="car-card__link" href="buy.html#rolls-royce-phantom-i">1928 Rolls-Royce Phantom I</a></h2>
+                <p class="car-card__sub type-body-md">7.7L inline-six · 4-speed manual</p>
+                <div class="car-card__prices">
+                  <div class="car-card__price-row">
+                    <span class="car-card__orig type-mono-sm">Orig list · Pre-war</span>
+                    <span class="car-card__orig type-mono-sm tabular-nums">not recorded</span>
+                  </div>
+                  <div class="car-card__price-row">
+                    <span class="type-label-sm">Sample asking</span>
+                    <span class="car-card__ask type-label-lg tabular-nums">$450,000</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- verify: 1933 Rolls-Royce Phantom II — period list price and sample asking price placeholder -->
+            <article class="car-card" data-era="prewar" data-marque="rolls-royce" data-search="1933 rolls-royce phantom ii 7.7l inline-six 4-speed manual saloon pre-war derby" data-car-card>
+              <div class="slideshow">
+                <div class="slide" data-slide-index="0">
+                  <img src="photos/rolls-royce-phantom-ii-1.jpg" alt="1933 Rolls-Royce Phantom II exterior view" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">1/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="1" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/rolls-royce-phantom-ii-2.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">2/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="2" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/rolls-royce-phantom-ii-3.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">3/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="3" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/rolls-royce-phantom-ii-4.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">4/4 · Interior</span>
+                </div>
+                <div class="gallery-controls">
+                  <button class="gallery-btn gallery-btn--prev" type="button" aria-label="Previous photo, 1933 Rolls-Royce Phantom II" data-gallery-prev>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg>
+                  </button>
+                  <button class="gallery-btn gallery-btn--next" type="button" aria-label="Next photo, 1933 Rolls-Royce Phantom II" data-gallery-next>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+                  </button>
+                  <button class="gallery-pause" type="button" aria-label="Pause slideshow, 1933 Rolls-Royce Phantom II" data-gallery-pause>
+                    <svg class="icon gallery-pause__icon gallery-pause__icon--pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12"></path><path d="M15 6v12"></path></svg>
+                    <svg class="icon gallery-pause__icon gallery-pause__icon--play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7-11-7z"></path></svg>
+                    <span class="gallery-pause__text" aria-hidden="true">Pause</span>
+                  </button>
+                  <div class="gallery-dots" role="group" aria-label="Choose photo, 1933 Rolls-Royce Phantom II">
+                    <button class="gallery-dot" type="button" aria-label="Show photo 1: Exterior, 1933 Rolls-Royce Phantom II" data-gallery-dot="0" aria-current="true"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 2: Exterior, 1933 Rolls-Royce Phantom II" data-gallery-dot="1"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 3: Exterior, 1933 Rolls-Royce Phantom II" data-gallery-dot="2"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 4: Interior, 1933 Rolls-Royce Phantom II" data-gallery-dot="3"></button>
+                  </div>
+                </div>
+              </div>
+              <div class="car-card__body">
+                <h2 class="type-headline-sm"><a class="car-card__link" href="buy.html#rolls-royce-phantom-ii">1933 Rolls-Royce Phantom II</a></h2>
+                <p class="car-card__sub type-body-md">7.7L inline-six · 4-speed manual</p>
+                <div class="car-card__prices">
+                  <div class="car-card__price-row">
+                    <span class="car-card__orig type-mono-sm">Orig list · Pre-war</span>
+                    <span class="car-card__orig type-mono-sm tabular-nums">not recorded</span>
+                  </div>
+                  <div class="car-card__price-row">
+                    <span class="type-label-sm">Sample asking</span>
+                    <span class="car-card__ask type-label-lg tabular-nums">$325,000</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- verify: 1957 Rolls-Royce Silver Cloud — original list price and sample asking price placeholder -->
+            <article class="car-card" data-era="1950s" data-marque="rolls-royce" data-search="1957 rolls-royce silver cloud 4.9l inline-six 4-speed automatic saloon 1950s crewe" data-car-card>
+              <div class="slideshow">
+                <div class="slide" data-slide-index="0">
+                  <img src="photos/rolls-royce-silver-cloud-1.jpg" alt="1957 Rolls-Royce Silver Cloud exterior view" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">1/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="1" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/rolls-royce-silver-cloud-2.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">2/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="2" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/rolls-royce-silver-cloud-3.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">3/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="3" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/rolls-royce-silver-cloud-4.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">4/4 · Interior</span>
+                </div>
+                <div class="gallery-controls">
+                  <button class="gallery-btn gallery-btn--prev" type="button" aria-label="Previous photo, 1957 Rolls-Royce Silver Cloud" data-gallery-prev>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg>
+                  </button>
+                  <button class="gallery-btn gallery-btn--next" type="button" aria-label="Next photo, 1957 Rolls-Royce Silver Cloud" data-gallery-next>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+                  </button>
+                  <button class="gallery-pause" type="button" aria-label="Pause slideshow, 1957 Rolls-Royce Silver Cloud" data-gallery-pause>
+                    <svg class="icon gallery-pause__icon gallery-pause__icon--pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12"></path><path d="M15 6v12"></path></svg>
+                    <svg class="icon gallery-pause__icon gallery-pause__icon--play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7-11-7z"></path></svg>
+                    <span class="gallery-pause__text" aria-hidden="true">Pause</span>
+                  </button>
+                  <div class="gallery-dots" role="group" aria-label="Choose photo, 1957 Rolls-Royce Silver Cloud">
+                    <button class="gallery-dot" type="button" aria-label="Show photo 1: Exterior, 1957 Rolls-Royce Silver Cloud" data-gallery-dot="0" aria-current="true"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 2: Exterior, 1957 Rolls-Royce Silver Cloud" data-gallery-dot="1"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 3: Exterior, 1957 Rolls-Royce Silver Cloud" data-gallery-dot="2"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 4: Interior, 1957 Rolls-Royce Silver Cloud" data-gallery-dot="3"></button>
+                  </div>
+                </div>
+              </div>
+              <div class="car-card__body">
+                <h2 class="type-headline-sm"><a class="car-card__link" href="buy.html#rolls-royce-silver-cloud">1957 Rolls-Royce Silver Cloud</a></h2>
+                <p class="car-card__sub type-body-md">4.9L inline-six · 4-speed automatic</p>
+                <div class="car-card__prices">
+                  <div class="car-card__price-row">
+                    <span class="car-card__orig type-mono-sm">Orig list · 1950s</span>
+                    <span class="car-card__orig type-mono-sm tabular-nums">~$14,000</span>
+                  </div>
+                  <div class="car-card__price-row">
+                    <span class="type-label-sm">Sample asking</span>
+                    <span class="car-card__ask type-label-lg tabular-nums">$85,000</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- verify: 1967 Rolls-Royce Silver Shadow — original list price and sample asking price placeholder -->
+            <article class="car-card" data-era="1960s" data-marque="rolls-royce" data-search="1967 rolls-royce silver shadow 6.2l v8 3-speed automatic saloon 1960s crewe" data-car-card>
+              <div class="slideshow">
+                <div class="slide" data-slide-index="0">
+                  <img src="photos/rolls-royce-silver-shadow-1.jpg" alt="1967 Rolls-Royce Silver Shadow exterior view" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">1/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="1" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/rolls-royce-silver-shadow-2.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">2/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="2" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/rolls-royce-silver-shadow-3.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">3/4 · Exterior</span>
+                </div>
+                <div class="slide" data-slide-index="3" aria-hidden="true">
+                  <img aria-hidden="true" src="photos/rolls-royce-silver-shadow-4.jpg" alt="" class="slide__img" width="1600" height="1200" decoding="async" loading="lazy">
+                  <span class="slide__label type-label-sm" aria-hidden="true">4/4 · Exterior</span>
+                </div>
+                <div class="gallery-controls">
+                  <button class="gallery-btn gallery-btn--prev" type="button" aria-label="Previous photo, 1967 Rolls-Royce Silver Shadow" data-gallery-prev>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg>
+                  </button>
+                  <button class="gallery-btn gallery-btn--next" type="button" aria-label="Next photo, 1967 Rolls-Royce Silver Shadow" data-gallery-next>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+                  </button>
+                  <button class="gallery-pause" type="button" aria-label="Pause slideshow, 1967 Rolls-Royce Silver Shadow" data-gallery-pause>
+                    <svg class="icon gallery-pause__icon gallery-pause__icon--pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12"></path><path d="M15 6v12"></path></svg>
+                    <svg class="icon gallery-pause__icon gallery-pause__icon--play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7-11-7z"></path></svg>
+                    <span class="gallery-pause__text" aria-hidden="true">Pause</span>
+                  </button>
+                  <div class="gallery-dots" role="group" aria-label="Choose photo, 1967 Rolls-Royce Silver Shadow">
+                    <button class="gallery-dot" type="button" aria-label="Show photo 1: Exterior, 1967 Rolls-Royce Silver Shadow" data-gallery-dot="0" aria-current="true"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 2: Exterior, 1967 Rolls-Royce Silver Shadow" data-gallery-dot="1"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 3: Exterior, 1967 Rolls-Royce Silver Shadow" data-gallery-dot="2"></button>
+                    <button class="gallery-dot" type="button" aria-label="Show photo 4: Exterior, 1967 Rolls-Royce Silver Shadow" data-gallery-dot="3"></button>
+                  </div>
+                </div>
+              </div>
+              <div class="car-card__body">
+                <h2 class="type-headline-sm"><a class="car-card__link" href="buy.html#rolls-royce-silver-shadow">1967 Rolls-Royce Silver Shadow</a></h2>
+                <p class="car-card__sub type-body-md">6.2L V8 · 3-speed automatic</p>
+                <div class="car-card__prices">
+                  <div class="car-card__price-row">
+                    <span class="car-card__orig type-mono-sm">Orig list · 1960s</span>
+                    <span class="car-card__orig type-mono-sm tabular-nums">~$19,700</span>
+                  </div>
+                  <div class="car-card__price-row">
+                    <span class="type-label-sm">Sample asking</span>
+                    <span class="car-card__ask type-label-lg tabular-nums">$38,000</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div id="explore-empty" class="card empty-state hidden">
+            <h2 class="type-headline-sm">No matching classics</h2>
+            <p class="empty-state__desc type-body-md">Try another marque, model, or decade filter.</p>
+            <button id="explore-empty-reset" type="button" class="btn btn--secondary">Show all 25 cars</button>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- Shared Site Footer -->
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <p class="type-body-md">Heritage Motors · Every great car has a story.</p>
+        <div class="site-footer__links type-label-sm">
+          <a href="index.html">Home</a>
+          <a href="buy.html">Buy</a>
+          <a href="discoveries.html">Discoveries</a>
+          <a href="profile.html">Profile</a>
+          <a href="credits.html">Photo credits</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Fixed 5-Destination Bottom Navigation -->
+  </div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

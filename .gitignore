@@ -1,0 +1,24 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and local test output
+*.log
+test-results/
+playwright-report/
+
+# Dependency folders (the site itself has no build step or dependencies)
+node_modules/
+
+# Python cache and virtual environments (tools/import_photos.py)
+__pycache__/
+*.py[cod]
+.venv/
+venv/

@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="View an example Heritage Motors collector profile with garage statistics, saved cars, and account shortcuts.">
+  <meta name="theme-color" content="#f6f1e9">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <!-- Placeholder: replace the heritagemotors.example URLs with the live domain before publishing. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Heritage Motors">
+  <meta property="og:title" content="Heritage Motors — Profile">
+  <meta property="og:description" content="View an example Heritage Motors collector profile with garage statistics, saved cars, and account shortcuts.">
+  <meta property="og:url" content="https://heritagemotors.example/profile.html">
+  <meta property="og:image" content="https://heritagemotors.example/photos/mercedes-300sl-gullwing-1.jpg">
+  <meta property="og:image:alt" content="1955 Mercedes-Benz 300 SL Gullwing, exterior view">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Heritage Motors — Profile">
+  <meta name="twitter:description" content="View an example Heritage Motors collector profile with garage statistics, saved cars, and account shortcuts.">
+  <meta name="twitter:image" content="https://heritagemotors.example/photos/mercedes-300sl-gullwing-1.jpg">
+  <meta name="twitter:image:alt" content="1955 Mercedes-Benz 300 SL Gullwing, exterior view">
+  <title>Heritage Motors — Profile</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="app-shell">
+    <!-- Shared App Header -->
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a href="index.html" class="brand-link">
+          <svg class="brand-mark" width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <circle cx="16" cy="16" r="14" stroke="#1c1915" stroke-width="1.75"></circle>
+            <path d="M5 19.5C9.5 16.5 22.5 16.5 27 19.5" stroke="#9c4a1f" stroke-width="1.75" stroke-linecap="round"></path>
+            <circle cx="16" cy="13" r="2.25" fill="#9c4a1f"></circle>
+          </svg>
+          <span class="type-headline-sm">Heritage Motors</span>
+        </a>
+        <nav aria-label="Primary navigation" class="bnav">
+      <ul class="bnav__list">
+        <li class="bnav__item">
+          <a href="index.html" class="bnav__link">
+            <svg class="bnav__icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M3 10.5 12 3l9 7.5"></path>
+              <path d="M5.5 9.5V20h13V9.5"></path>
+              <path d="M10 20v-5.5h4V20"></path>
+            </svg>
+            <span class="bnav__label type-label-sm">Home</span>
+          </a>
+        </li>
+        <li class="bnav__item">
+          <a href="explore.html" class="bnav__link">
+            <svg class="bnav__icon" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="9"></circle>
+              <polygon points="15.5 8.5 13.5 13.5 8.5 15.5 10.5 10.5 15.5 8.5"></polygon>
+            </svg>
+            <span class="bnav__label type-label-sm">Explore</span>
+          </a>
+        </li>
+        <li class="bnav__item">
+          <a href="buy.html" class="bnav__link">
+            <svg class="bnav__icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M6 8h12l-1 12H7L6 8z"></path>
+              <path d="M9 8V6a3 3 0 0 1 6 0v2"></path>
+            </svg>
+            <span class="bnav__label type-label-sm">Buy</span>
+          </a>
+        </li>
+        <li class="bnav__item">
+          <a href="discoveries.html" class="bnav__link">
+            <svg class="bnav__icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M2 5.5A2.5 2.5 0 0 1 4.5 3H12v17H4.5A2.5 2.5 0 0 0 2 22V5.5z"></path>
+              <path d="M22 5.5A2.5 2.5 0 0 0 19.5 3H12v17h7.5a2.5 2.5 0 0 1 2.5 2V5.5z"></path>
+            </svg>
+            <span class="bnav__label type-label-sm">Discoveries</span>
+          </a>
+        </li>
+        <li class="bnav__item">
+          <a href="profile.html" class="bnav__link" aria-current="page">
+            <svg class="bnav__icon" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="8" r="4"></circle>
+              <path d="M4.5 20a7.5 7.5 0 0 1 15 0"></path>
+            </svg>
+            <span class="bnav__label type-label-sm">Profile</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+        <span class="header-meta type-mono-sm">25 cars</span>
+      </div>
+    </header>
+
+    <main id="main-content" class="site-main" tabindex="-1">
+      <div class="container page-body">
+        <div class="profile-layout">
+          <!-- Left column: Collector identity & example shortlist -->
+          <div class="profile-col">
+            <section class="profile-hero" aria-labelledby="profile-heading">
+              <div class="avatar" aria-hidden="true">
+                <span class="type-headline-md">CL</span>
+              </div>
+              <div class="section-stack section-stack--tight">
+                <h1 id="profile-heading" class="type-headline-md">Clara Lindqvist</h1>
+                <p class="profile-hero__sub type-body-md">Collector member · Monterey &amp; Geneva</p>
+              </div>
+            </section>
+
+            <section aria-labelledby="shortlist-heading" class="menu-section">
+              <h2 id="shortlist-heading" class="type-headline-sm heading--tight">Example shortlist</h2>
+              <div class="card menu-list">
+                <a href="buy.html#mercedes-300sl-gullwing" class="shortlist-item">
+                  <span class="shortlist-item__left">
+                    <img src="photos/mercedes-300sl-gullwing-1.jpg" alt="" class="shortlist-item__thumb" width="1600" height="1200" decoding="async" loading="lazy">
+                    <span class="shortlist-item__meta">
+                      <span class="type-title-md">1955 Mercedes-Benz 300 SL Gullwing</span>
+                      <span class="shortlist-item__price type-mono-sm tabular-nums">Sample asking: $1,420,000</span>
+                    </span>
+                  </span>
+                  <svg class="icon menu-item__chevron" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="m9 6 6 6-6 6"></path>
+                  </svg>
+                </a>
+
+                <a href="buy.html#jaguar-e-type-series-1" class="shortlist-item">
+                  <span class="shortlist-item__left">
+                    <img src="photos/jaguar-e-type-series-1-1.jpg" alt="" class="shortlist-item__thumb" width="1600" height="1200" decoding="async" loading="lazy">
+                    <span class="shortlist-item__meta">
+                      <span class="type-title-md">1961 Jaguar E-Type Series 1</span>
+                      <span class="shortlist-item__price type-mono-sm tabular-nums">Sample asking: $165,000</span>
+                    </span>
+                  </span>
+                  <svg class="icon menu-item__chevron" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="m9 6 6 6-6 6"></path>
+                  </svg>
+                </a>
+
+                <a href="buy.html#porsche-911-carrera-rs-27" class="shortlist-item">
+                  <span class="shortlist-item__left">
+                    <img src="photos/porsche-911-carrera-rs-27-1.jpg" alt="" class="shortlist-item__thumb" width="1600" height="1200" decoding="async" loading="lazy">
+                    <span class="shortlist-item__meta">
+                      <span class="type-title-md">1973 Porsche 911 Carrera RS 2.7</span>
+                      <span class="shortlist-item__price type-mono-sm tabular-nums">Sample asking: $540,000</span>
+                    </span>
+                  </span>
+                  <svg class="icon menu-item__chevron" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="m9 6 6 6-6 6"></path>
+                  </svg>
+                </a>
+              </div>
+            </section>
+          </div>
+
+          <!-- Right column: Catalogue links & account notice -->
+          <div class="profile-col">
+            <section aria-labelledby="shortcuts-heading" class="menu-section">
+              <h2 id="shortcuts-heading" class="type-headline-sm heading--tight">Catalogue shortcuts</h2>
+              <div class="card menu-list">
+                <a href="explore.html" class="menu-item">
+                  <span class="menu-item__left">
+                    <svg class="icon menu-item__icon" viewBox="0 0 24 24" aria-hidden="true">
+                      <circle cx="12" cy="12" r="9"></circle>
+                      <polygon points="15.5 8.5 13.5 13.5 8.5 15.5 10.5 10.5 15.5 8.5"></polygon>
+                    </svg>
+                    <span class="type-body-md">Explore all 25 vehicles by era or marque</span>
+                  </span>
+                  <svg class="icon menu-item__chevron" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="m9 6 6 6-6 6"></path>
+                  </svg>
+                </a>
+
+                <a href="buy.html" class="menu-item">
+                  <span class="menu-item__left">
+                    <svg class="icon menu-item__icon" viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M6 8h12l-1 12H7L6 8z"></path>
+                      <path d="M9 8V6a3 3 0 0 1 6 0v2"></path>
+                    </svg>
+                    <span class="type-body-md">Open 25 acquisition dossiers</span>
+                  </span>
+                  <svg class="icon menu-item__chevron" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="m9 6 6 6-6 6"></path>
+                  </svg>
+                </a>
+
+                <a href="payment.html" class="menu-item">
+                  <span class="menu-item__left">
+                    <svg class="icon menu-item__icon" viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M3 7h11v9H3z"></path>
+                      <path d="M14 10h4l3 3v3h-7v-6z"></path>
+                      <circle cx="7.5" cy="17.5" r="1.5"></circle>
+                      <circle cx="17.5" cy="17.5" r="1.5"></circle>
+                    </svg>
+                    <span class="type-body-md">Review a reservation estimate</span>
+                  </span>
+                  <svg class="icon menu-item__chevron" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="m9 6 6 6-6 6"></path>
+                  </svg>
+                </a>
+
+                <a href="discoveries.html" class="menu-item">
+                  <span class="menu-item__left">
+                    <svg class="icon menu-item__icon" viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M2 5.5A2.5 2.5 0 0 1 4.5 3H12v17H4.5A2.5 2.5 0 0 0 2 22V5.5z"></path>
+                      <path d="M22 5.5A2.5 2.5 0 0 0 19.5 3H12v17h7.5a2.5 2.5 0 0 1 2.5 2V5.5z"></path>
+                    </svg>
+                    <span class="type-body-md">Read engineering discoveries</span>
+                  </span>
+                  <svg class="icon menu-item__chevron" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="m9 6 6 6-6 6"></path>
+                  </svg>
+                </a>
+              </div>
+            </section>
+
+            <div class="notice-banner type-body-md" role="note">
+              <strong>Static profile example:</strong> Sign-in, saved vehicles, and live inquiries require a backend service.
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Shared Site Footer -->
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <p class="type-body-md">Heritage Motors · Every great car has a story.</p>
+        <div class="site-footer__links type-label-sm">
+          <a href="index.html">Home</a>
+          <a href="explore.html">Explore</a>
+          <a href="buy.html">Buy</a>
+          <a href="discoveries.html">Discoveries</a>
+          <a href="credits.html">Photo credits</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Fixed 5-Destination Bottom Navigation -->
+  </div>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
