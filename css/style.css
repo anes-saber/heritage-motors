@@ -1116,6 +1116,118 @@ button {
 }
 
 /* --------------------------------------------------------------------------
+   7b. Car Info Graph
+   -------------------------------------------------------------------------- */
+
+.infograph {
+  --infograph-label: 5.25rem;
+  display: grid;
+  gap: var(--gutter-sm);
+  padding: var(--gutter-sm) var(--gutter-md);
+  background-color: var(--surface-container);
+  border: 1px solid var(--outline-variant);
+  border-radius: var(--radius-default);
+}
+
+.infograph--compact {
+  --infograph-label: 4.75rem;
+  gap: 6px;
+  padding: 10px 12px;
+}
+
+.infograph__head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--gutter-sm);
+}
+
+.infograph__title {
+  color: var(--on-surface-variant);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.infograph__note {
+  color: var(--outline);
+  font-size: 0.625rem;
+  line-height: 1;
+  letter-spacing: 0.04em;
+}
+
+.infograph__rows {
+  display: grid;
+  gap: 6px;
+}
+
+.infograph__row {
+  display: grid;
+  grid-template-columns: var(--infograph-label) minmax(2rem, 1fr) auto;
+  align-items: center;
+  gap: var(--gutter-sm);
+}
+
+.infograph__label {
+  color: var(--on-surface-variant);
+  white-space: nowrap;
+}
+
+.infograph__track {
+  position: relative;
+  height: 6px;
+  background-color: rgba(28, 25, 21, 0.1);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.infograph__bar {
+  display: block;
+  width: var(--w, 0%);
+  min-width: 2px;
+  height: 100%;
+  border-radius: inherit;
+  background-color: var(--on-surface-variant);
+}
+
+.infograph__bar--era {
+  background-color: var(--outline);
+}
+
+.infograph__bar--orig {
+  background-color: var(--ink);
+}
+
+.infograph__bar--ask {
+  background-color: var(--primary);
+}
+
+.infograph__bar--mult {
+  background-color: var(--on-primary-container);
+}
+
+.infograph__value {
+  color: var(--on-surface);
+  text-align: right;
+  white-space: nowrap;
+}
+
+.infograph__row--empty .infograph__track {
+  background-color: transparent;
+  border: 1px dashed var(--outline-variant);
+}
+
+.infograph__row--empty .infograph__value {
+  color: var(--outline);
+}
+
+@media (max-width: 380px) {
+  .infograph__row {
+    grid-template-columns: 4.25rem minmax(2rem, 1fr) auto;
+    gap: 6px;
+  }
+}
+
+/* --------------------------------------------------------------------------
    8. Home Page Sections
    -------------------------------------------------------------------------- */
 

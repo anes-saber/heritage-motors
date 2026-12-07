@@ -1,0 +1,38 @@
+name: Restore car photos
+
+# Run manually once to download the credited Commons photos on GitHub's
+# runners and commit them, so the full-size photo set never has to be pushed
+# from a slow local connection.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  photos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Pillow
+        run: pip install --quiet pillow
+
+      - name: Download and process photos
+        run: python tools/restore_photos.py
+
+      - name: Commit photos
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add photos
+          if git diff --cached --quiet; then
+            echo "No photo changes to commit"
+          else
+            git commit -m "Add car photography and photo credits"
+            git push
+          fi
